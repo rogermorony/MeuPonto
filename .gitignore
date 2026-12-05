@@ -1,0 +1,6 @@
+*.sqlite
+*.sqlite-*
+*.db
+MeuPonto-backup-*.json
+backup*.json
+node_modules/
